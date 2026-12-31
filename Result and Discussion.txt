@@ -1,0 +1,9 @@
+## Comparative Analysis and Observations
+
+A comparative study was conducted between the Stream function–Vorticity formulation using the Finite Difference Method (FDM) and the SIMPLE algorithm using the Finite Volume Method (FVM) for two-dimensional lid-driven cavity flow.
+
+The FDM solver demonstrated a convergence error norm of approximately \(10^{-6}\), whereas the SIMPLE solver converged at approximately \(10^{-3}\). Furthermore, the velocity profiles obtained using the Stream function–Vorticity formulation showed close agreement with the benchmark results reported by Ghia et al., while the SIMPLE solution exhibited noticeable deviations.
+
+The improved agreement observed with FDM may be attributed to the direct satisfaction of continuity through the stream function formulation, along with differences in spatial discretization and boundary treatment. In contrast, the SIMPLE algorithm requires iterative pressure–velocity coupling, which introduces additional convergence requirements.
+
+These observations highlight the influence of numerical formulation, discretization, and convergence behaviour on CFD solution accuracy. The results are specific to the present implementations and simulation conditions and do not imply an inherent accuracy advantage of FDM over FVM.
