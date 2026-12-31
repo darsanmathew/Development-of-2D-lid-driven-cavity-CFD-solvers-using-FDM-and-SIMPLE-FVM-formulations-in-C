@@ -1,0 +1,2 @@
+# Development-of-2D-lid-driven-cavity-CFD-solvers-using-FDM-and-SIMPLE-FVM-formulations-in-C
+This project focuses on the numerical simulation of two-dimensional incompressible lid-driven cavity flow through the development of two independent CFD solvers in C. The objective is to understand, implement, and compare different numerical approaches for solving the incompressible Navier–Stokes equations.
