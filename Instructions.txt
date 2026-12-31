@@ -1,0 +1,74 @@
+## Running the CFD Solvers
+
+Both the FDM and FVM solvers are implemented in C. Python is used for post-processing and visualization of the simulation results.
+
+### 1. Prerequisites
+
+Ensure that the following are installed:
+
+- GCC compiler
+- Python 3
+- NumPy
+- Matplotlib
+- SciPy
+
+Install the required Python libraries using:
+
+```bash
+pip install numpy matplotlib scipy
+```
+
+### 2. Compile and Run the C Solver
+
+Navigate to the respective solver directory (`FDM` or `FVM`) and compile the source files.
+
+For a single C source file:
+
+```bash
+gcc file_name.c -o out -lm
+```
+
+For multiple C source files:
+
+```bash
+gcc src/*.c -o out -lm
+```
+
+Execute the compiled program:
+
+```bash
+./out
+```
+
+Provide the required simulation parameters through the input file, if applicable.
+
+The solver will generate the corresponding output data file.
+
+### 3. Generate Plots
+
+After completing the simulation, navigate to the directory containing the Python post-processing script and execute:
+
+```bash
+python3 plot.py
+```
+
+The script reads the generated simulation data and produces the following visualizations:
+
+- U-velocity contours
+- V-velocity contours
+- Pressure contours (SIMPLE solver)
+- Streamline plots (where applicable)
+- Horizontal and vertical centerline velocity profiles
+- Comparison with Ghia et al. benchmark results
+
+### 4. Execution Workflow
+
+The general workflow is:
+
+1. Select the desired numerical solver (FDM or FVM).
+2. Configure the simulation parameters in the input file.
+3. Compile the C source code.
+4. Execute the solver to generate numerical results.
+5. Run the Python plotting script to visualize the results.
+
+**Note:** Ensure that the output data file is generated successfully before executing the plotting script. The plotting script must reference the correct output filename and directory.
