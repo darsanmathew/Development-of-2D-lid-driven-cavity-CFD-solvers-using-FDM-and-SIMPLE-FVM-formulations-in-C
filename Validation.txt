@@ -1,2 +1,1 @@
-U. Ghia, K.N. Ghia, and C. T. Shin, “High-Resolutions for Incompressible Flow Using the Navier
-Stokes Equations”, Journal of Computational Physics, vol. 48, pp. 387-411, 1982. 
+U. Ghia, K.N. Ghia, and C. T. Shin, “High-Resolutions for Incompressible Flow Using the Navier Stokes Equations”, Journal of Computational Physics, vol. 48, pp. 387-411, 1982. 
